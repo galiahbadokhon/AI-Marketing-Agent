@@ -1,0 +1,84 @@
+/* Tempo Design System — tokens.css
+ * Put this file in src/styles/tokens.css and import it once in the root layout.
+ * Use the variables everywhere: color: var(--ink); padding: var(--space-5);
+ * Never hard-code a hex value, font size or spacing in a screen. */
+
+@import url('https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap');
+
+:root {
+
+  /* Colour — brand */
+  --navy-900: #0B1026;
+  --purple-500: #5B4BFF;
+  --purple-600: #4A3AE8;
+  --purple-300: #8A7DFF;
+  --purple-100: #EEECFF;
+  --purple-700: #4338CA;
+  --mint-500: #20C997;
+  --mint-700: #0E7A5C;
+  --mint-100: #E6F8F1;
+  --sky-200: #C0D6FF;
+  --cream-50: #FCF4F1;
+
+  /* Colour — surfaces & text */
+  --surface: #F6F7FA;
+  --surface-raised: #FFFFFF;
+  --line: #E4E6EF;
+  --ink: var(--navy-900);
+  --ink-muted: #5A6178;
+  --on-primary: #FFFFFF;
+
+  /* Colour — status */
+  --danger: #C9302C;
+  --danger-100: #FDECEA;
+  --danger-700: #B42318;
+  --warning-100: #FFF4E0;
+  --warning-700: #A15C07;
+
+  /* Colour — platforms (chips and chart lines only) */
+  --instagram: #E1306C;
+  --snapchat: #FFFC00;
+  --x-black: #000000;
+  --search-console: #4285F4;
+
+  /* Fonts */
+  --font-sans: 'Readex Pro', system-ui, sans-serif;
+  --font-display: 'Readex Pro', system-ui, sans-serif;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 1px 2px rgba(11,16,38,0.06), 0 4px 12px rgba(11,16,38,0.04);
+  --shadow-pop: 0 12px 32px rgba(11,16,38,0.16);
+
+  /* Layout sizes */
+  --sidebar-width: 232px;
+  --topbar-height: 64px;
+  --control-height: 40px;
+  --content-max: 1280px;
+}
+
+/* Text styles — use as class names: <h1 class="h1"> */
+.display { font-family: var(--font-display); font-size: 32px; line-height: 40px; font-weight: 700; letter-spacing: -0.01em; }
+.h1 { font-family: var(--font-display); font-size: 24px; line-height: 32px; font-weight: 600; }
+.h2 { font-family: var(--font-display); font-size: 18px; line-height: 26px; font-weight: 600; }
+.kpi { font-family: var(--font-display); font-size: 28px; line-height: 34px; font-weight: 600; }
+.body-lg { font-family: var(--font-sans); font-size: 16px; line-height: 26px; font-weight: 400; }
+.body { font-family: var(--font-sans); font-size: 14px; line-height: 22px; font-weight: 400; }
+.label { font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 500; }
+.caption { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 400; }
+
+html { font-family: var(--font-sans); color: var(--ink); background: var(--surface); }

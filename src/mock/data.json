@@ -1,0 +1,1313 @@
+{
+  "_readme": "Shared fake data for all Tempo screens until the NestJS API is ready (Design System §05). Names come from our documents: persona Khalid Al-Otaibi, agency account manager in Jeddah with a team of 4, eight clients and two junior editors (report §7.2, §7.5); client Noon Saudi (presentation slide 5); a perfume brand and a café as other clients (report §7.5); a client with view-only access (user story, report §7.4). Fields ending in 'Ago' are durations before now (m = minutes, h = hours, d = days); src/lib/seed.ts turns them into timestamps.",
+  "demo": {
+    "email": "khalid@agency.sa",
+    "password": "Tempo@2026",
+    "mfaCode": "123456"
+  },
+  "user": {
+    "name": "Khalid Al-Otaibi",
+    "email": "khalid@agency.sa",
+    "password": "Tempo@2026",
+    "type": "agency",
+    "calendar": "gregorian",
+    "verified": true,
+    "mfa": true,
+    "mfaSecret": "JBSW Y3DP EHPK 3PXP K4LN",
+    "recovery": [
+      "7KQ2-M9XD",
+      "P4RT-8WZN",
+      "C6HV-2LBQ",
+      "X9FJ-T3KE",
+      "N2GY-5RMA",
+      "B8DS-W4HU",
+      "Q5LN-7ZCT",
+      "E3MW-9KPV"
+    ]
+  },
+  "subscription": {
+    "plan": "agency",
+    "renewsIn": "18d",
+    "paymentMethod": {
+      "brand": "mada",
+      "last4": "4417",
+      "exp": "08/28"
+    }
+  },
+  "currentWorkspace": "ws-noon",
+  "workspaces": [
+    {
+      "id": "ws-agency",
+      "name": "Khalid Al-Otaibi",
+      "personal": true,
+      "lang": "ar",
+      "c1": "#5B4BFF",
+      "c2": "#20C997",
+      "createdAgo": "120d"
+    },
+    {
+      "id": "ws-noon",
+      "name": "Noon Saudi",
+      "lang": "ar",
+      "c1": "#FEEE00",
+      "c2": "#404553",
+      "createdAgo": "95d"
+    },
+    {
+      "id": "ws-perfume",
+      "name": "Perfume brand",
+      "lang": "ar",
+      "c1": "#B4235A",
+      "c2": "#F6C1D3",
+      "createdAgo": "60d"
+    },
+    {
+      "id": "ws-cafe",
+      "name": "Café",
+      "lang": "ar",
+      "c1": "#0F6E6E",
+      "c2": "#C8E6E0",
+      "createdAgo": "21d"
+    }
+  ],
+  "connections": {
+    "ws-agency": {
+      "instagram": {
+        "handle": "@khalid.agency",
+        "sinceAgo": "118d",
+        "lastSyncAgo": "2h"
+      },
+      "x": {
+        "handle": "@khalidagency",
+        "sinceAgo": "118d",
+        "lastSyncAgo": "2h"
+      }
+    },
+    "ws-noon": {
+      "instagram": {
+        "handle": "@noonsaudi",
+        "sinceAgo": "93d",
+        "lastSyncAgo": "40m"
+      },
+      "x": {
+        "handle": "@noon_saudi",
+        "sinceAgo": "93d",
+        "lastSyncAgo": "40m"
+      },
+      "gsc": {
+        "handle": "sc-domain:noon.com",
+        "sinceAgo": "90d",
+        "lastSyncAgo": "3h"
+      },
+      "snapchat": {
+        "handle": "@noonsaudi",
+        "sinceAgo": "80d",
+        "lastSyncAgo": "40m"
+      }
+    },
+    "ws-perfume": {
+      "instagram": {
+        "handle": "@perfume.brand",
+        "sinceAgo": "58d",
+        "lastSyncAgo": "1h"
+      },
+      "snapchat": {
+        "handle": "@perfumebrand",
+        "sinceAgo": "50d",
+        "lastSyncAgo": "1h"
+      }
+    },
+    "ws-cafe": {}
+  },
+  "members": [
+    {
+      "id": "m1",
+      "name": "Khalid Al-Otaibi",
+      "email": "khalid@agency.sa",
+      "role": "owner",
+      "ws": "all",
+      "status": "active",
+      "me": true
+    },
+    {
+      "id": "m2",
+      "name": "Junior Editor 1",
+      "email": "editor1@agency.sa",
+      "role": "editor",
+      "ws": [
+        "ws-noon",
+        "ws-perfume"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "m3",
+      "name": "Junior Editor 2",
+      "email": "editor2@agency.sa",
+      "role": "editor",
+      "ws": [
+        "ws-noon",
+        "ws-cafe"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "m4",
+      "name": "Noon Saudi (client)",
+      "email": "client@noon.example",
+      "role": "viewer",
+      "ws": [
+        "ws-noon"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "m5",
+      "name": "",
+      "email": "editor3@agency.sa",
+      "role": "editor",
+      "ws": [
+        "ws-cafe"
+      ],
+      "status": "pending",
+      "invitedAgo": "2d"
+    },
+    {
+      "id": "m6",
+      "name": "",
+      "email": "client@perfume.example",
+      "role": "viewer",
+      "ws": [
+        "ws-perfume"
+      ],
+      "status": "pending",
+      "invitedAgo": "9d"
+    }
+  ],
+  "invoices": [
+    {
+      "no": "INV-2026-0118",
+      "dateAgo": "12d",
+      "plan": "agency",
+      "sub": 499
+    },
+    {
+      "no": "INV-2026-0087",
+      "dateAgo": "42d",
+      "plan": "agency",
+      "sub": 499
+    },
+    {
+      "no": "INV-2026-0051",
+      "dateAgo": "72d",
+      "plan": "starter",
+      "sub": 189
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n-drop",
+      "k": "n.drop",
+      "v": {
+        "p": "x",
+        "m": "er",
+        "ws": "ws-noon",
+        "pct": "23.1",
+        "from": "1.56%",
+        "to": "1.2%",
+        "th": 20
+      },
+      "ago": "2h",
+      "read": false,
+      "kind": "danger",
+      "icon": "chart"
+    },
+    {
+      "id": "n00",
+      "k": "n.post.failed",
+      "v": {
+        "c": "سناب اليوم: وش أكثر شي ودّك تلقاه في عروض الج…"
+      },
+      "ago": "1d",
+      "read": false,
+      "kind": "danger",
+      "icon": "alert"
+    },
+    {
+      "id": "n0",
+      "k": "n.post.failed",
+      "v": {
+        "c": "خصومات الجمعة البيضاء بدأت على نون 🔥 لا يفوتك!"
+      },
+      "ago": "2d",
+      "read": false,
+      "kind": "danger",
+      "icon": "alert"
+    },
+    {
+      "id": "n1",
+      "k": "n.accepted",
+      "v": {
+        "n": "Junior Editor 1",
+        "r": "editor"
+      },
+      "ago": "35m",
+      "read": false,
+      "kind": "info",
+      "icon": "users"
+    },
+    {
+      "id": "n2",
+      "k": "n.synced",
+      "v": {
+        "p": "gsc",
+        "ws": "ws-noon"
+      },
+      "ago": "3h",
+      "read": false,
+      "kind": "success",
+      "icon": "refresh"
+    },
+    {
+      "id": "n3",
+      "k": "n.expired",
+      "v": {
+        "e": "client@perfume.example"
+      },
+      "ago": "2d",
+      "read": false,
+      "kind": "warning",
+      "icon": "mail"
+    },
+    {
+      "id": "n4",
+      "k": "n.invoice",
+      "v": {
+        "no": "INV-2026-0118",
+        "a": 573.85
+      },
+      "ago": "12d",
+      "read": true,
+      "kind": "info",
+      "icon": "card"
+    },
+    {
+      "id": "n-report",
+      "k": "n.report",
+      "v": {
+        "ws": "ws-noon",
+        "r": "r-oct"
+      },
+      "ago": "21d",
+      "read": true,
+      "kind": "success",
+      "icon": "file"
+    }
+  ],
+  "content": {
+    "_note": "Module B (Mays). Posts use dayOffset (days from today) + time in Saudi time. Sources: White Friday post = presentation slide 5; occasions = report §4; 8–10 PM = report §7.2 / UC-02 step 7; failures = UC-02 alt. flows 11a, 11b; Eid al-Adha brief = report §7.5. engagementRate 5.6% = presentation slide 5 (Instagram engagement). Approval: 'Approve Post extends UC-02 when a workspace requires approval' (report §9.3).",
+    "aiCredits": 48,
+    "brandStyleTemplate": "Friendly Hijazi voice, short sentences, one call to action, mention نون, 1–3 hashtags.",
+    "posts": [
+      {
+        "id": "p-101",
+        "ws": "ws-noon",
+        "caption": "الجمعة البيضاء قرّبت! جهّز قائمة أمنياتك من الحين، وفعّل التنبيهات عشان تكون أول من يوصله أقوى العروض على نون.",
+        "translation": "White Friday is almost here! Build your wishlist now and turn on notifications so you're the first to get noon's biggest deals.",
+        "hashtags": [
+          "#عروض",
+          "#نون",
+          "#الجمعة_البيضاء"
+        ],
+        "platforms": [
+          "instagram"
+        ],
+        "status": "scheduled",
+        "dayOffset": 5,
+        "time": "20:30",
+        "dialect": "both",
+        "score": 88,
+        "author": "Khalid Al-Otaibi"
+      },
+      {
+        "id": "p-102",
+        "ws": "ws-noon",
+        "caption": "عيد الأضحى قرّب! جهّزوا كشخة العيد وهدايا الأهل من نون قبل الزحمة.",
+        "hashtags": [
+          "#عيد_الأضحى",
+          "#نون"
+        ],
+        "platforms": [
+          "snapchat",
+          "x",
+          "instagram"
+        ],
+        "status": "pending",
+        "dayOffset": 3,
+        "time": "21:00",
+        "dialect": "hijazi",
+        "score": 84,
+        "author": "Junior Editor 1"
+      },
+      {
+        "id": "p-103",
+        "ws": "ws-noon",
+        "caption": "اليوم الوطني يجمعنا 💚 عروض خاصة بمناسبة اليوم الوطني السعودي على نون.",
+        "hashtags": [
+          "#اليوم_الوطني_السعودي",
+          "#نون"
+        ],
+        "platforms": [
+          "x",
+          "instagram"
+        ],
+        "status": "pending",
+        "dayOffset": 4,
+        "time": "20:00",
+        "dialect": "najdi",
+        "score": 79,
+        "author": "Junior Editor 2"
+      },
+      {
+        "id": "p-104",
+        "ws": "ws-noon",
+        "caption": "مع يوم التأسيس نحتفل بتاريخنا 🇸🇦 تشكيلة مستوحاة من التراث، قريباً على نون.",
+        "hashtags": [
+          "#يوم_التأسيس",
+          "#نون"
+        ],
+        "platforms": [
+          "instagram",
+          "snapchat"
+        ],
+        "status": "scheduled",
+        "dayOffset": 9,
+        "time": "21:00",
+        "dialect": "msa",
+        "score": 82,
+        "author": "Khalid Al-Otaibi"
+      },
+      {
+        "id": "p-105",
+        "ws": "ws-noon",
+        "caption": "رمضان كريم 🌙 كل اللي تحتاجه لسفرة رمضان يوصلك من نون.",
+        "hashtags": [
+          "#رمضان",
+          "#نون"
+        ],
+        "platforms": [
+          "instagram",
+          "x"
+        ],
+        "status": "draft",
+        "dialect": "hijazi",
+        "score": 76,
+        "author": "Junior Editor 1"
+      },
+      {
+        "id": "p-106",
+        "ws": "ws-noon",
+        "caption": "White Friday is almost here! Build your wishlist now and turn on notifications so you're the first to get noon's biggest deals.",
+        "hashtags": [
+          "#WhiteFriday"
+        ],
+        "platforms": [
+          "x"
+        ],
+        "status": "draft",
+        "dialect": "english",
+        "score": 71,
+        "author": "Junior Editor 2"
+      },
+      {
+        "id": "p-107",
+        "ws": "ws-noon",
+        "caption": "قائمة أمنياتك جاهزة؟ ✨ العد التنازلي للجمعة البيضاء بدأ على نون.",
+        "hashtags": [
+          "#الجمعة_البيضاء",
+          "#نون"
+        ],
+        "platforms": [
+          "instagram",
+          "snapchat"
+        ],
+        "status": "published",
+        "dayOffset": -1,
+        "time": "20:30",
+        "dialect": "hijazi",
+        "score": 86,
+        "reach": 48200,
+        "author": "Khalid Al-Otaibi",
+        "engagementRate": 5.6
+      },
+      {
+        "id": "p-108",
+        "ws": "ws-noon",
+        "caption": "توصيل سريع لكل مدن المملكة 🚚 اطلب الحين من نون.",
+        "hashtags": [
+          "#نون"
+        ],
+        "platforms": [
+          "x",
+          "instagram"
+        ],
+        "status": "published",
+        "dayOffset": -3,
+        "time": "21:00",
+        "dialect": "najdi",
+        "score": 77,
+        "reach": 31750,
+        "author": "Junior Editor 1",
+        "engagementRate": 4.1
+      },
+      {
+        "id": "p-109",
+        "ws": "ws-noon",
+        "caption": "Your wishlist, delivered. Shop the latest deals on noon.",
+        "hashtags": [
+          "#noon"
+        ],
+        "platforms": [
+          "x"
+        ],
+        "status": "published",
+        "dayOffset": -6,
+        "time": "20:00",
+        "dialect": "english",
+        "score": 63,
+        "reach": 12900,
+        "author": "Junior Editor 2",
+        "engagementRate": 3.2
+      },
+      {
+        "id": "p-110",
+        "ws": "ws-noon",
+        "caption": "سناب اليوم: وش أكثر شي ودّك تلقاه في عروض الجمعة البيضاء؟ 👀",
+        "hashtags": [
+          "#الجمعة_البيضاء"
+        ],
+        "platforms": [
+          "snapchat"
+        ],
+        "status": "failed",
+        "dayOffset": -1,
+        "time": "21:00",
+        "dialect": "najdi",
+        "score": 72,
+        "errorCode": "snapchat_not_approved",
+        "author": "Khalid Al-Otaibi"
+      },
+      {
+        "id": "p-111",
+        "ws": "ws-noon",
+        "caption": "خصومات الجمعة البيضاء بدأت على نون 🔥 لا يفوتك!",
+        "hashtags": [
+          "#الجمعة_البيضاء",
+          "#نون"
+        ],
+        "platforms": [
+          "x"
+        ],
+        "status": "failed",
+        "dayOffset": -2,
+        "time": "20:00",
+        "dialect": "hijazi",
+        "score": 80,
+        "errorCode": "api_error",
+        "author": "Junior Editor 2"
+      },
+      {
+        "id": "p-112",
+        "ws": "ws-noon",
+        "caption": "🌙 رمضان قرّب — ابدأ قائمة أمنياتك من الحين على نون.",
+        "hashtags": [
+          "#رمضان",
+          "#نون"
+        ],
+        "platforms": [
+          "instagram"
+        ],
+        "status": "published",
+        "dayOffset": -12,
+        "time": "21:00",
+        "dialect": "hijazi",
+        "score": 68,
+        "reach": 61400,
+        "engagementRate": 4.6,
+        "author": "Junior Editor 1"
+      },
+      {
+        "id": "p-113",
+        "ws": "ws-noon",
+        "caption": "📱 The new iPhone just dropped on noon. Fast delivery across the Kingdom.",
+        "hashtags": [
+          "#noon"
+        ],
+        "platforms": [
+          "x"
+        ],
+        "status": "published",
+        "dayOffset": -18,
+        "time": "20:00",
+        "dialect": "english",
+        "score": 64,
+        "reach": 98200,
+        "engagementRate": 2.0,
+        "author": "Junior Editor 2"
+      },
+      {
+        "id": "p-114",
+        "ws": "ws-noon",
+        "caption": "👗 عروض أسبوع الموضة — خصم 40% على كل التشكيلة الجديدة.",
+        "hashtags": [
+          "#نون",
+          "#موضة"
+        ],
+        "platforms": [
+          "instagram"
+        ],
+        "status": "published",
+        "dayOffset": -24,
+        "time": "20:30",
+        "dialect": "najdi",
+        "score": 58,
+        "reach": 44800,
+        "engagementRate": 4.0,
+        "author": "Khalid Al-Otaibi"
+      },
+      {
+        "id": "p-200",
+        "ws": "ws-noon",
+        "caption": "🛍️ تخفيضات مفاجئة! خصم يصل إلى 60% على الإلكترونيات هذا الجمعة فقط. تسوّق الحين على نون.",
+        "translation": "🛍️ Flash Sale! Up to 60% off electronics this Friday only. Shop now on noon.",
+        "hashtags": [
+          "#نون_السعودية",
+          "#تخفيضات"
+        ],
+        "platforms": [
+          "instagram"
+        ],
+        "status": "published",
+        "dayOffset": -2,
+        "time": "20:30",
+        "dialect": "hijazi",
+        "score": 92,
+        "reach": 84200,
+        "engagementRate": 5.1,
+        "author": "Khalid Al-Otaibi"
+      },
+      {
+        "id": "p-201",
+        "ws": "ws-noon",
+        "caption": "🚀 Big news: noon Same-Day Delivery is now live in Riyadh. Order by 2 PM, get it tonight.",
+        "hashtags": [
+          "#NoonSaudi"
+        ],
+        "platforms": [
+          "x"
+        ],
+        "status": "published",
+        "dayOffset": -4,
+        "time": "13:00",
+        "dialect": "english",
+        "score": 71,
+        "reach": 142000,
+        "engagementRate": 2.1,
+        "author": "Junior Editor 2"
+      },
+      {
+        "id": "p-202",
+        "ws": "ws-noon",
+        "caption": "🌙 رمضان قرّب — ابدأ قائمة أمنياتك من الحين على نون.",
+        "hashtags": [
+          "#رمضان",
+          "#نون"
+        ],
+        "platforms": [
+          "instagram"
+        ],
+        "status": "published",
+        "dayOffset": -12,
+        "time": "21:00",
+        "dialect": "hijazi",
+        "score": 68,
+        "reach": 61400,
+        "engagementRate": 4.6,
+        "author": "Junior Editor 1"
+      },
+      {
+        "id": "p-203",
+        "ws": "ws-noon",
+        "caption": "📱 The new iPhone just dropped on noon. Fast delivery across the Kingdom.",
+        "hashtags": [
+          "#noon"
+        ],
+        "platforms": [
+          "x"
+        ],
+        "status": "published",
+        "dayOffset": -18,
+        "time": "20:00",
+        "dialect": "english",
+        "score": 64,
+        "reach": 98200,
+        "engagementRate": 2.0,
+        "author": "Junior Editor 2"
+      },
+      {
+        "id": "p-204",
+        "ws": "ws-noon",
+        "caption": "👗 عروض أسبوع الموضة — خصم 40% على كل التشكيلة الجديدة.",
+        "hashtags": [
+          "#نون",
+          "#موضة"
+        ],
+        "platforms": [
+          "instagram"
+        ],
+        "status": "published",
+        "dayOffset": -24,
+        "time": "20:30",
+        "dialect": "najdi",
+        "score": 58,
+        "reach": 44800,
+        "engagementRate": 4.0,
+        "author": "Khalid Al-Otaibi"
+      }
+    ],
+    "requiresApproval": {
+      "ws-noon": true
+    }
+  },
+  "analytics": {
+    "_note": "Module C (Galiah) — Unified Analytics (UC-03). Per client workspace and date range: each metric is [this period, previous period]. 'series' = one value per day, oldest first, ending today (IG = daily reach, X = daily impressions). Search Console queries = [query, clicks, impressions, avg. position]. alertDropPct = FR-C05 (alert when a metric drops more than 20%). Only platforms that are connected in Settings › Connected accounts are shown. 7-day Noon Saudi numbers come from the screens design.",
+    "alertDropPct": 20,
+    "workspaces": {
+      "ws-noon": {
+        "7d": {
+          "instagram": {
+            "reach": [
+              1240000,
+              1103200
+            ],
+            "er": [
+              4.8,
+              4.5
+            ],
+            "followers": [
+              384000,
+              376100
+            ],
+            "series": [
+              158000,
+              172000,
+              145000,
+              192000,
+              248000,
+              214000,
+              210000
+            ]
+          },
+          "x": {
+            "impressions": [
+              2100000,
+              1996200
+            ],
+            "er": [
+              1.2,
+              1.56
+            ],
+            "followers": [
+              128000,
+              127490
+            ],
+            "series": [
+              282000,
+              312000,
+              295000,
+              318000,
+              338000,
+              290000,
+              265000
+            ]
+          },
+          "gsc": {
+            "clicks": [
+              15680,
+              14478
+            ],
+            "impressions": [
+              198000,
+              192050
+            ],
+            "series": {
+              "clicks": [
+                1960,
+                1850,
+                2200,
+                2410,
+                2720,
+                2290,
+                2250
+              ],
+              "impressions": [
+                25500,
+                24300,
+                27900,
+                30000,
+                33400,
+                28900,
+                28000
+              ]
+            },
+            "queries": [
+              [
+                "noon saudi",
+                4230,
+                28400,
+                1.2
+              ],
+              [
+                "noon.com",
+                3890,
+                18200,
+                1.1
+              ],
+              [
+                "noon sale",
+                2150,
+                14800,
+                2.3
+              ],
+              [
+                "online shopping saudi",
+                1840,
+                52100,
+                4.8
+              ],
+              [
+                "noon app",
+                1560,
+                9400,
+                2.1
+              ],
+              [
+                "buy electronics saudi",
+                920,
+                31500,
+                7.2
+              ],
+              [
+                "electronics online ksa",
+                680,
+                24900,
+                8.9
+              ],
+              [
+                "best online store saudi",
+                410,
+                18700,
+                11.4
+              ]
+            ]
+          }
+        },
+        "30d": {
+          "instagram": {
+            "reach": [
+              4860000,
+              4430000
+            ],
+            "er": [
+              4.9,
+              4.7
+            ],
+            "followers": [
+              384000,
+              371500
+            ],
+            "series": [
+              157528,
+              164243,
+              160283,
+              169268,
+              214326,
+              177267,
+              154050,
+              161073,
+              161911,
+              156178,
+              169212,
+              202925,
+              178539,
+              169059,
+              153665,
+              165732,
+              159839,
+              188008,
+              215381,
+              177937,
+              171976,
+              152173,
+              178799,
+              153456,
+              170805,
+              203619,
+              176030,
+              168850,
+              154764,
+              173104
+            ]
+          },
+          "x": {
+            "impressions": [
+              8700000,
+              8200000
+            ],
+            "er": [
+              1.38,
+              1.6
+            ],
+            "followers": [
+              128000,
+              126900
+            ],
+            "series": [
+              273107,
+              281767,
+              264295,
+              282202,
+              337400,
+              290136,
+              277428,
+              266295,
+              279767,
+              265488,
+              296155,
+              347666,
+              311372,
+              278034,
+              260380,
+              288704,
+              263584,
+              311235,
+              366034,
+              293095,
+              287196,
+              256317,
+              283337,
+              270898,
+              285390,
+              355754,
+              284118,
+              277031,
+              277158,
+              288657
+            ]
+          },
+          "gsc": {
+            "clicks": [
+              64200,
+              60100
+            ],
+            "impressions": [
+              829000,
+              815000
+            ],
+            "series": {
+              "clicks": [
+                2068,
+                2061,
+                1981,
+                2219,
+                2650,
+                2204,
+                2082,
+                2085,
+                2102,
+                1974,
+                2079,
+                2688,
+                2255,
+                2119,
+                2056,
+                2054,
+                1910,
+                2239,
+                2474,
+                2206,
+                1921,
+                1888,
+                1997,
+                1998,
+                2097,
+                2545,
+                2187,
+                2090,
+                1879,
+                2092
+              ],
+              "impressions": [
+                25554,
+                28305,
+                25803,
+                29395,
+                32791,
+                28152,
+                25244,
+                26574,
+                28546,
+                23810,
+                27070,
+                32603,
+                27531,
+                25633,
+                25675,
+                26290,
+                23372,
+                27891,
+                33158,
+                28667,
+                27076,
+                25984,
+                27110,
+                25202,
+                28760,
+                31884,
+                29804,
+                26542,
+                26545,
+                28029
+              ]
+            },
+            "queries": [
+              [
+                "noon saudi",
+                17400,
+                117000,
+                1.2
+              ],
+              [
+                "noon.com",
+                16100,
+                75400,
+                1.1
+              ],
+              [
+                "noon sale",
+                8900,
+                61200,
+                2.2
+              ],
+              [
+                "online shopping saudi",
+                7600,
+                214000,
+                4.7
+              ],
+              [
+                "noon app",
+                6300,
+                38900,
+                2.0
+              ],
+              [
+                "buy electronics saudi",
+                3800,
+                129000,
+                7.0
+              ],
+              [
+                "electronics online ksa",
+                2800,
+                102000,
+                8.6
+              ],
+              [
+                "best online store saudi",
+                1300,
+                91500,
+                11.1
+              ]
+            ]
+          }
+        }
+      },
+      "ws-agency": {
+        "7d": {
+          "instagram": {
+            "reach": [
+              18400,
+              16900
+            ],
+            "er": [
+              3.9,
+              3.7
+            ],
+            "followers": [
+              5240,
+              5180
+            ],
+            "series": [
+              2524,
+              2691,
+              2383,
+              2881,
+              3213,
+              2714,
+              2494
+            ]
+          },
+          "x": {
+            "impressions": [
+              22100,
+              23400
+            ],
+            "er": [
+              1.1,
+              1.2
+            ],
+            "followers": [
+              2050,
+              2040
+            ],
+            "series": [
+              2903,
+              3162,
+              2801,
+              3154,
+              3845,
+              3226,
+              3009
+            ]
+          }
+        },
+        "30d": {
+          "instagram": {
+            "reach": [
+              71200,
+              66800
+            ],
+            "er": [
+              3.8,
+              3.8
+            ],
+            "followers": [
+              5240,
+              5010
+            ],
+            "series": [
+              2191,
+              2587,
+              2304,
+              2468,
+              2990,
+              2554,
+              2311,
+              2219,
+              2579,
+              2408,
+              2566,
+              3076,
+              2472,
+              2237,
+              2280,
+              2405,
+              2363,
+              2472,
+              2905,
+              2742,
+              2357,
+              2225,
+              2488,
+              2144,
+              2585,
+              3259,
+              2715,
+              2404,
+              2257,
+              2437
+            ]
+          },
+          "x": {
+            "impressions": [
+              96300,
+              91000
+            ],
+            "er": [
+              1.15,
+              1.1
+            ],
+            "followers": [
+              2050,
+              1990
+            ],
+            "series": [
+              2838,
+              3252,
+              2903,
+              3387,
+              3840,
+              3200,
+              3100,
+              3128,
+              3282,
+              2998,
+              3403,
+              4033,
+              3201,
+              2995,
+              2905,
+              2971,
+              2728,
+              3191,
+              3807,
+              3386,
+              3152,
+              2937,
+              3314,
+              3061,
+              3456,
+              3856,
+              3199,
+              2890,
+              2849,
+              3038
+            ]
+          }
+        }
+      },
+      "ws-perfume": {
+        "7d": {
+          "instagram": {
+            "reach": [
+              96500,
+              104200
+            ],
+            "er": [
+              6.2,
+              5.4
+            ],
+            "followers": [
+              41800,
+              41200
+            ],
+            "series": [
+              13057,
+              14363,
+              13100,
+              14229,
+              17374,
+              14921,
+              12356
+            ]
+          }
+        },
+        "30d": {
+          "instagram": {
+            "reach": [
+              412000,
+              389000
+            ],
+            "er": [
+              5.9,
+              5.6
+            ],
+            "followers": [
+              41800,
+              39900
+            ],
+            "series": [
+              13073,
+              14334,
+              12972,
+              14647,
+              16964,
+              13806,
+              13415,
+              12568,
+              14156,
+              13258,
+              14043,
+              16807,
+              15130,
+              13315,
+              12318,
+              13051,
+              12022,
+              14911,
+              17634,
+              13750,
+              13474,
+              13565,
+              13921,
+              12322,
+              14303,
+              16255,
+              13523,
+              13698,
+              13057,
+              13708
+            ]
+          }
+        }
+      }
+    }
+  },
+  "reports": {
+    "_note": "Module D (Galiah) — Reports (UC-04). endAgo / createdAgo / sharedAgo are durations before now; a share link is valid for 7 days (FR-D04). Old demo reports reuse the 30-day numbers.",
+    "list": [
+      {
+        "id": "r-mid",
+        "ws": "ws-noon",
+        "range": "7d",
+        "endAgo": "0d",
+        "createdAgo": "3h",
+        "lang": "en",
+        "sharedAgo": "1d",
+        "sections": {
+          "summary": true,
+          "platforms": true,
+          "top": true,
+          "web": true,
+          "recs": true
+        },
+        "branding": true
+      },
+      {
+        "id": "r-oct",
+        "ws": "ws-noon",
+        "range": "30d",
+        "endAgo": "21d",
+        "createdAgo": "21d",
+        "lang": "both",
+        "sharedAgo": "21d",
+        "sections": {
+          "summary": true,
+          "platforms": true,
+          "top": true,
+          "web": true,
+          "recs": true
+        },
+        "branding": true
+      },
+      {
+        "id": "r-sep",
+        "ws": "ws-noon",
+        "range": "30d",
+        "endAgo": "51d",
+        "createdAgo": "51d",
+        "lang": "ar",
+        "sharedAgo": "51d",
+        "sections": {
+          "summary": true,
+          "platforms": true,
+          "top": true,
+          "web": false,
+          "recs": true
+        },
+        "branding": false
+      }
+    ]
+  }
+}
