@@ -1,7 +1,7 @@
 import SharedReportPageClient from "./SharedReportClient";
 
 export function generateStaticParams() {
-  return [];
+  return [{ token: "_" }];
 }
 
 export default function SharedReportPage() {
